@@ -12,7 +12,7 @@
 
 ## 🛠️ 如何使用
 
-1. **安装应用**：在 [Releases](https://github.com/MurasameCyan/KVideo-AndroidAPP/releases) 页面获取构建好的APK文件并安装到您的Android设备上。
+1. **安装应用**：在 [Releases](https://github.com/wxuanhuang/newKVideo-AndroidTV/releases/tag/v1.0.0) 页面获取构建好的APK文件并安装到您的Android设备上。
 2. **配置地址**：首次启动APP时，系统会引导您填入您的KVideo站点链接，直播源订阅地址连接，弹幕源地址。
 3. **开始观看**：配置完成后，APP将加载您的KVideo界面和直播界面，您可以开始浏览和观看视频。
 
